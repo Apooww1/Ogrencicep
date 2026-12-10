@@ -1,0 +1,337 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fc;
+    color: #25243a;
+    line-height: 1.6;
+}
+
+.header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 15px #0000000c;
+}
+
+.logo {
+    color: #6558e8;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45445a;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #6558e8;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #6558e8, #9a75ef);
+    border-radius: 25px;
+    padding: 55px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero > div:first-child {
+    max-width: 650px;
+}
+
+.tag {
+    background: #ffffff30;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 25px 0 15px;
+}
+
+.hero h1 span {
+    color: #ffe78a;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.hero-icon {
+    font-size: 100px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: #ffcf68;
+    color: #302b50;
+    padding: 13px 23px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat, .section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #25243a08;
+}
+
+.stat span {
+    font-size: 30px;
+}
+
+.stat h3 {
+    margin-top: 8px;
+}
+
+.stat p, .section > p {
+    color: #77768b;
+    font-size: 14px;
+}
+
+.section {
+    margin: 22px 0;
+    scroll-margin-top: 90px;
+}
+
+.section h2 {
+    margin-bottom: 8px;
+    color: #393354;
+}
+
+.input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input, select {
+    flex: 1;
+    min-width: 120px;
+    padding: 13px;
+    border: 1px solid #deddeb;
+    border-radius: 10px;
+    font-size: 14px;
+    background: white;
+    color: #25243a;
+}
+
+button {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover, .btn:hover {
+    opacity: .85;
+}
+
+.list {
+    display: grid;
+    gap: 10px;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    border-radius: 10px;
+    background: #f3f2ff;
+}
+
+.list-item small {
+    color: #77768b;
+}
+
+.list-item.done span {
+    text-decoration: line-through;
+    opacity: .5;
+}
+
+.delete-btn {
+    background: #ffe6e8;
+    color: #d83c50;
+}
+
+.result {
+    background: #f0efff;
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 12px;
+    color: #5145c8;
+    font-weight: bold;
+}
+
+.game-info {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 430px;
+    margin: 20px 0;
+}
+
+.card {
+    min-height: 75px;
+    font-size: 30px;
+    background: #6558e8;
+    border-radius: 13px;
+}
+
+.card.open, .card.matched {
+    background: #eeeaff;
+    color: #5145c8;
+}
+
+.card.matched {
+    opacity: .5;
+}
+
+.tip {
+    background: #fff6dd;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 15px;
+    color: #69521c;
+}
+
+footer {
+    text-align: center;
+    background: #292542;
+    color: white;
+    padding: 35px 15px;
+}
+
+footer p {
+    color: #c8c5df;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    .header {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 0 5px;
+        gap: 15px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    main {
+        padding: 20px 13px;
+    }
+
+    .hero {
+        padding: 30px 22px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat, .section {
+        padding: 18px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    input, select, .input-row button {
+        width: 100%;
+    }
+
+    .game-board {
+        gap: 7px;
+    }
+
+    .card {
+        min-height: 65px;
+    }
+}
+```
