@@ -1,1 +1,122 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6558e8">
+    <title>ÖğrenciCep | Öğrenci Asistanın</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<header class="header">
+    <a href="#" class="logo">🎓 ÖğrenciCep</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <nav id="nav">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#program">Ders Programı</a>
+        <a href="#notlar">Not Hesaplama</a>
+        <a href="#gorevler">Görevler</a>
+        <a href="#oyun">Hafıza Oyunu</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="anasayfa">
+    <div>
+        <span class="tag">✨ Öğrenmenin eğlenceli yolu</span>
+        <h1>Başarıya giden yol <span>ÖğrenciCep'ten</span> geçer!</h1>
+        <p>Derslerini planla, hedeflerini belirle, bilgini geliştir ve başarıya bir adım daha yaklaş.</p>
+        <a href="#program" class="btn">Hemen Başla →</a>
+    </div>
+    <div class="hero-icon">📚</div>
+</section>
+
+<section class="stats">
+    <div class="stat"><span>📖</span><h3>Planla</h3><p>Derslerini düzenle</p></div>
+    <div class="stat"><span>🎯</span><h3>Hedefle</h3><p>Hedeflerine ulaş</p></div>
+    <div class="stat"><span>🧠</span><h3>Geliş</h3><p>Hafızanı güçlendir</p></div>
+    <div class="stat"><span>🏆</span><h3>Başar</h3><p>Kendini keşfet</p></div>
+</section>
+
+<section class="section" id="program">
+    <h2>📅 Haftalık Ders Programı</h2>
+    <p>Derslerini aşağıya yazarak programını oluştur.</p>
+    <div class="input-row">
+        <select id="day">
+            <option value="Pazartesi">Pazartesi</option>
+            <option value="Salı">Salı</option>
+            <option value="Çarşamba">Çarşamba</option>
+            <option value="Perşembe">Perşembe</option>
+            <option value="Cuma">Cuma</option>
+            <option value="Cumartesi">Cumartesi</option>
+            <option value="Pazar">Pazar</option>
+        </select>
+        <input id="lesson" placeholder="Ders adı">
+        <input id="lessonTime" type="time">
+        <button onclick="addLesson()">Ekle</button>
+    </div>
+    <div id="scheduleList" class="list"></div>
+</section>
+
+<section class="section" id="notlar">
+    <h2>📝 Not Hesaplama</h2>
+    <p>Sınav ve performans notlarını girerek ortalamanı hesapla.</p>
+    <div class="input-row">
+        <input type="number" id="exam1" placeholder="1. sınav" min="0" max="100">
+        <input type="number" id="exam2" placeholder="2. sınav" min="0" max="100">
+        <input type="number" id="oral" placeholder="Performans" min="0" max="100">
+        <button onclick="calculateGrade()">Hesapla</button>
+    </div>
+    <div id="gradeResult" class="result">Ortalaman burada görünecek.</div>
+</section>
+
+<section class="section" id="gorevler">
+    <h2>✅ Yapılacaklar Listesi</h2>
+    <p>Günlük hedeflerini belirle ve tamamladıkça işaretle.</p>
+    <div class="input-row">
+        <input id="taskInput" placeholder="Örneğin: Matematik tekrar et">
+        <button onclick="addTask()">Görev Ekle</button>
+    </div>
+    <div id="taskList" class="list"></div>
+</section>
+
+<section class="section" id="oyun">
+    <h2>🧠 Hafıza Oyunu</h2>
+    <p>Aynı emojileri eşleştirerek hafızanı test et!</p>
+    <div class="game-info">Hamle: <span id="moves">0</span></div>
+    <div id="gameBoard" class="game-board"></div>
+    <button class="btn" onclick="startGame()">Oyunu Yeniden Başlat</button>
+    <div id="gameMessage" class="result"></div>
+</section>
+
+<section class="section">
+    <h2>⏳ Sınav Geri Sayımı</h2>
+    <p>Sınav tarihini seç ve kalan süreyi takip et.</p>
+    <div class="input-row">
+        <input type="datetime-local" id="examDate">
+        <button onclick="startCountdown()">Tarihi Ayarla</button>
+    </div>
+    <div id="countdown" class="result">Henüz sınav tarihi seçilmedi.</div>
+</section>
+
+<section class="section">
+    <h2>💡 Başarı Köşesi</h2>
+    <div class="tip">
+        "Başarı, her gün küçük adımlar atarak büyük hedeflere ulaşmaktır."
+        <br><br>Bugün kendin için bir şey öğren! 🌟
+    </div>
+</section>
+</main>
+
+<footer>
+    <h2>🎓 ÖğrenciCep</h2>
+    <p>Planla • Öğren • Geliş • Başar</p>
+    <p>© 2026 ÖğrenciCep | Öğrenciler için ücretsiz eğitim platformu.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
